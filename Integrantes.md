@@ -1,9 +1,9 @@
-# Luis Felipe Ariza Ortiz
+## Luis Felipe Ariza Ortiz
 
-# Andrés Felipe Giraldo Malagón
+## Andrés Felipe Giraldo Malagón
 
-# Sonia Carolina Molina Moreno
+## Sonia Carolina Molina Moreno
 
-# David Andrés Ramírez Monroy
+## David Andrés Ramírez Monroy
 
-# William Orlando Rodríguez Buitrago
+## William Orlando Rodríguez Buitrago
