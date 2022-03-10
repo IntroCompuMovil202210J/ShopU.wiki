@@ -14,7 +14,7 @@
 <p align="center" width="100%">
 <img src="https://user-images.githubusercontent.com/48973101/157593210-fa1a9862-a162-422a-83f7-3a17078872ce.png" class="center" width="250" height="300"  />
 </p>
-<p align="justify" width="100%"> Estudiante de 9 semestre de ingeniería de sistemas de la universidad Pontificia Universidad Javeriana. Gustos hacia la parte de diseño y arquitectura de software. Me gusta mucho la danza y el mundo del cine.  </p>
+<p align="justify" width="100%"> Estudiante de noveno semestre de ingeniería de sistemas de la universidad Pontificia Universidad Javeriana. Gustos hacia la parte de diseño y arquitectura de software. Me gusta mucho la danza y el mundo del cine.  </p>
 
 ## David Andrés Ramírez Monroy
 <p align="center" width="100%">
