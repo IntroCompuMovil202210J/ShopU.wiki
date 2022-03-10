@@ -21,5 +21,6 @@
 
 ## William Orlando Rodríguez Buitrago
 <p align="center" width="100%">
-<img src="https://user-images.githubusercontent.com/48973101/157593554-736e2925-8764-4c53-b8a9-b4ae3453546a.png" class="center" width="260" height="260"  />
+<img src="https://user-images.githubusercontent.com/48973101/157594451-5f0d4f4f-dd1a-4918-864a-d026e5a406ca.png" class="center" width="260" height="260"  />
 </p>
+
