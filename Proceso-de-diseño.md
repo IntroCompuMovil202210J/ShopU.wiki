@@ -9,3 +9,4 @@
 </p>
 
 ## Mockups Iniciales
+https://www.figma.com/proto/0DOOLa1eoiEnbRLfgbsAKP/mockups-shopu?page-id=0%3A1&node-id=1%3A3&viewport=241%2C48%2C0.53&scaling=scale-down&starting-point-node-id=1%3A3&show-proto-sidebar=1
