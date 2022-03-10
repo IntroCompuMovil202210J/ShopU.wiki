@@ -26,4 +26,4 @@
 <p align="center" width="100%">
 <img src="https://user-images.githubusercontent.com/48973101/157594451-5f0d4f4f-dd1a-4918-864a-d026e5a406ca.png" class="center" width="260" height="260"  />
 </p>
-<p align="justify" width="100%"> Soy estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, sede Colombia. Tengo conocimientos en desarrollo back-end y front-end web y en ciertos lenguajes de programación como C, C++, R, Java y Python. Actualmente estoy interesada en el desarrollo de páginas web y desarrollo de software. Mi pasiones son la danza y tennis. Considero que soy una persona responsable, que se adapta fácilmente a los cambios.  </p>
+<p align="justify" width="100%"> Estudiante de noveno semestre de ingeniería de sistemas con manejo de lenguajes de programación cómo java, c/c++, Python, etc. Interesado en el desarrollo de software, manejó de redes, manejo de bases de datos y otros campos de conocimiento. Cómo otros intereses, me gusta el tenis, la música y el ajedrez.  </p>
