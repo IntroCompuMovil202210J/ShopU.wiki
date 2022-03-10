@@ -8,7 +8,7 @@
 <p align="center" width="100%">
 <img src="https://user-images.githubusercontent.com/48973101/157593680-54d8fca4-4999-4f2c-a9d4-f334c9160808.png" class="center" width="250" height="260"  />
 </p>
-<p align="justify" width="100%"> Estudiante de ultimo ano de ingeniería de sistemas de la Pontificia Universidad Javeriana, con conocimientos básicos de diseno, ilustración, desarrollo back end y front end en aplicaciones Web. Actualmente estoy interesado en el desarrollo móvil y diseño de interfaces. </p>
+<p align="justify" width="100%"> Estudiante de ultimo año de ingeniería de sistemas de la Pontificia Universidad Javeriana, con conocimientos básicos de diseno, ilustración, desarrollo back end y front end en aplicaciones Web. Actualmente estoy interesado en el desarrollo móvil y diseño de interfaces. </p>
 
 ## Sonia Carolina Molina Moreno
 <p align="center" width="100%">
