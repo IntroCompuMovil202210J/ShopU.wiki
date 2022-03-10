@@ -8,7 +8,7 @@
 <p align="center" width="100%">
 <img src="https://user-images.githubusercontent.com/48973101/157593680-54d8fca4-4999-4f2c-a9d4-f334c9160808.png" class="center" width="250" height="260"  />
 </p>
-<p align="justify" width="100%"> Soy estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, sede Colombia. Tengo conocimientos en desarrollo back-end y front-end web y en ciertos lenguajes de programación como C, C++, R, Java y Python. Actualmente estoy interesada en el desarrollo de páginas web y desarrollo de software. Mi pasiones son la danza y tennis. Considero que soy una persona responsable, que se adapta fácilmente a los cambios.  </p>
+<p align="justify" width="100%"> Estudiante de ultimo ano de ingeniería de sistemas de la Pontificia Universidad Javeriana, con conocimientos básicos de diseno, ilustración, desarrollo back end y front end en aplicaciones Web. Actualmente estoy interesado en el desarrollo móvil y diseño de interfaces. </p>
 
 ## Sonia Carolina Molina Moreno
 <p align="center" width="100%">
