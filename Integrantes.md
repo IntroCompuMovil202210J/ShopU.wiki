@@ -2,7 +2,7 @@
 <p align="center" width="100%">
 <img src="https://user-images.githubusercontent.com/48973101/157592494-7c98c31b-57e9-4724-b633-ac3387575432.png" class="center" width="260" height="260"  />
 </p>
-<p align="justify" width="100%"> Soy estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, sede Colombia. Tengo conocimientos en desarrollo back-end y front-end web y en ciertos lenguajes de programación como C, C++, R, Java y Python. Actualmente estoy interesada en el desarrollo de páginas web y desarrollo de software. Mi pasiones son la danza y tennis. Considero que soy una persona responsable, que se adapta fácilmente a los cambios.  </p>
+<p align="justify" width="100%"> Estudiante de noveno semestre de ingenieria de sistemas con conocimientos en desarrollo back-end y front-end con conocimientos en lenguajes de programacion tales como C++, java, C y python. Actualmente estoy en proceso de aprendizaje de aplicaciones moviles en android y con gran interes en seguir aprendiendo en este campo. </p>
 
 ## Andrés Felipe Giraldo Malagón
 <p align="center" width="100%">
