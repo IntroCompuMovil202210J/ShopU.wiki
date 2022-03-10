@@ -14,7 +14,7 @@
 <p align="center" width="100%">
 <img src="https://user-images.githubusercontent.com/48973101/157593210-fa1a9862-a162-422a-83f7-3a17078872ce.png" class="center" width="250" height="300"  />
 </p>
-<p align="justify" width="100%"> Soy estudiante de séptimo semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, sede Colombia. Tengo conocimientos en desarrollo back-end y front-end web y en ciertos lenguajes de programación como C, C++, R, Java y Python. Actualmente estoy interesada en el desarrollo de páginas web y desarrollo de software. Mi pasiones son la danza y tennis. Considero que soy una persona responsable, que se adapta fácilmente a los cambios.  </p>
+<p align="justify" width="100%"> Estudiante de 9 semestre de ingeniería de sistemas de la universidad Pontificia Universidad Javeriana. Gustos hacia la parte de diseño y arquitectura de software. Me gusta mucho la danza y el mundo del cine.  </p>
 
 ## David Andrés Ramírez Monroy
 <p align="center" width="100%">
