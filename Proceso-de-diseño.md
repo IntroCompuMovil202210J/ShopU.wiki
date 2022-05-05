@@ -1,11 +1,11 @@
 ## Historias de usuario
 <p align="center" width="100%">
-<img src="https://user-images.githubusercontent.com/48973101/157590896-a37a81c8-df78-4d70-b333-acc189fe3d0e.jpg" class="center" width="850" height="450"  />
+<img src="https://user-images.githubusercontent.com/48973101/166924977-072e0bca-cd25-4642-bb35-7add963c3827.jpg" class="center" width="850" height="450"  />
 </p>
 
 ## Diagrama de clases
 <p align="center" width="100%">
-<img src="https://user-images.githubusercontent.com/48973101/157590615-47c4b59b-97c7-4379-b9b3-155b4693208c.png" class="center" width="850" height="450"  />
+<img src="https://user-images.githubusercontent.com/48973101/166924768-5e98c4e1-3021-4dd9-b5f8-e13ba2ffc3b7.jpg" class="center" width="850" height="450"  />
 </p>
 
 ## Mockups Iniciales
